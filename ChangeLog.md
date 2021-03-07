@@ -1,0 +1,154 @@
+## 3.x Version
+
+### 2020.7.5 Release 3.2
+
+(1) New Feature
+
+- `强制两位` 功能可以指定使用“截位”还是“四舍五入”了。[#17](https://github.com/jitwxs/163MusicLyrics/issues/17)
+
+- 不再单独提供 `批量搜索` 选择框，程序会自动识别是否是批量搜索
+
+- 可以使用 `Enter` 键，替代 `搜索` 按钮
+
+（2）Optimized
+
+- 系统异常处理重构，更加精简
+
+### 2020.6.26 Release 3.1
+
+(1) New Feature
+
+- 增加保存编码 UTF-8-BOM、GBK [#15](https://github.com/jitwxs/163MusicLyrics/issues/15)
+
+### 2020.6.21 Release 3.0
+
+(1) New Feature
+
+- UI 布局重构
+
+- 当修改配置时，结果信息动态渲染
+
+- 增加歌曲直链提取功能
+
+## 2.x Version
+
+### 2020.4.18 Release 2.9
+
+(1) Fix Bugs
+
+- 修改报错提示 [#11](https://github.com/jitwxs/163MusicLyrics/issues/11)
+
+### 2020.4.5 Release 2.8
+
+(1) Fix Bugs
+
+- 搜索报错 [#8](https://github.com/jitwxs/163MusicLyrics/issues/8)
+- App 图标 [#10](https://github.com/jitwxs/163MusicLyrics/issues/10)
+
+### 2020.3.26 Release 2.7
+
+(1) Fix Bugs
+
+- 双语歌词空行显示分隔符 [#7](https://github.com/jitwxs/163MusicLyrics/issues/7)
+
+### 2020.3.26 Release 2.6
+
+(1) New Feature
+
+- 支持指定文件编码
+
+### 2020.3.17 Release 2.5
+
+(1) Fix Bugs
+
+- 叠句下载问题 [#6](https://github.com/jitwxs/163MusicLyrics/issues/6)
+
+### 2020.3.10 Release 2.4
+
+(1) Fix Bugs
+
+- 合并显示时，译文顺序错乱 [#5](https://github.com/jitwxs/163MusicLyrics/issues/5)
+
+### 2020.3.8 Release 2.3
+
+(1) New Feature
+
+- 更换HTTP组件，提高可用性
+
+### 2019.3.3 Release 2.2
+
+(1) New Feature
+
+- 增加批量保存输出日志
+
+- 处理文件名非法字符
+
+### 2019.2.10 Release 2.1
+
+(1) Fix Bugs
+
+- 多歌手只能显示第一个的问题
+
+### 2019.1.28 Release 2.0
+
+(1) New Feature
+
+- 自定义双语歌词的输出格式
+
+- 批量保存功能
+
+(2) Remove Feature
+
+- 强制排序功能
+
+## Beta Version
+
+### 2017.10.4
+
+(1) New Feature
+
+- 对于有特殊需求的人，增加强制排序功能。如不开启，默认只对不包含非空时间戳的歌词排序
+
+### 2017.10.3
+
+(1) New Feature
+
+- 支持时间戳强制保留两位小数（测试），如无特殊需求无需开启
+
+- 重构代码
+
+- 绿色版运行需要 `Newtonsoft.Json.dll` 的支持
+
+### 2017.8.19
+
+(1) Fix Bugs
+
+- 因为歌曲id错误导致的程序异常
+
+### 2017.7.27
+
+(1) New Feature
+
+现在保存歌词可以选择命名格式，为以下三种，默认为第一种：
+
+- 歌曲名 - 歌手
+
+- 歌手 - 歌曲名
+
+- 歌曲名
+
+### 2017.5.8
+
+(1) New Feature
+
+- 对中英文歌词结果排序显示
+
+- 输入id号后显示歌词的同时能够显示歌曲名和歌手信息
+
+- 保存文件时默认保存文件名为“歌曲名 - 歌手”的格式
+
+### 2017.3.11
+
+(1) New Feature
+
+- 为歌词增加了翻译歌词
