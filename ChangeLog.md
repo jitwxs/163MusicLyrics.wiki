@@ -1,5 +1,17 @@
 ## 3.x Version
 
+### 2022.2.27 Release 3.3
+
+(1) New Feature
+
+- 支持批量处理单个或多个专辑下的所有歌曲 [#3](https://github.com/jitwxs/163MusicLyrics/issues/3)
+
+（2）Optimized
+
+- 优化代码性能
+- 网易云接口改为 HTTPS 调用 
+- 提升调用 HTTP 接口时的查询性能
+
 ### 2020.7.5 Release 3.2
 
 (1) New Feature
