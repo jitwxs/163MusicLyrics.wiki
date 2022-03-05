@@ -5,7 +5,7 @@
 （1）New Feature
 
 - 输出区域支持复制
-- 保存时新增 Unicode 编码格式
+- 保存时新增 `Unicode` 编码格式
 
 （2）Fix Bugs
 
