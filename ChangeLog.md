@@ -1,5 +1,33 @@
 ## 3.x Version
 
+### 2022.03.05 Release 3.5
+
+（1）New Feature
+
+- 输出区域支持复制
+- 保存时新增 Unicode 编码格式
+
+（2）Fix Bugs
+
+- 修复点击保存按钮前如果配置发生变更时，需要重新点击搜索按钮才能保存的问题
+
+（3）Optimized
+
+- 提升批量搜索时的程序性能
+
+### 2022.03.02 Release 3.4
+
+（1）Fix Bugs
+
+- 修复 v3.3 版本中，对于单个歌曲，保存时直接报错的问题 [#36](https://github.com/jitwxs/163MusicLyrics/pull/36)
+- 修复当输入重复 ID 时，程序报错问题 [#37](https://github.com/jitwxs/163MusicLyrics/pull/37)
+
+（2）Optimized
+
+- 优化输入多个 ID 时，对空格的处理 [#36](https://github.com/jitwxs/163MusicLyrics/pull/36)
+- 优化获取 VIP 歌曲直链时的错误提示 [#36](https://github.com/jitwxs/163MusicLyrics/pull/36)
+- 优化批量处理时，控制台日志 [#36](https://github.com/jitwxs/163MusicLyrics/pull/36)
+
 ### 2022.2.27 Release 3.3
 
 (1) New Feature
@@ -17,9 +45,7 @@
 (1) New Feature
 
 - `强制两位` 功能可以指定使用“截位”还是“四舍五入”了。[#17](https://github.com/jitwxs/163MusicLyrics/issues/17)
-
 - 不再单独提供 `批量搜索` 选择框，程序会自动识别是否是批量搜索
-
 - 可以使用 `Enter` 键，替代 `搜索` 按钮
 
 （2）Optimized
@@ -37,9 +63,7 @@
 (1) New Feature
 
 - UI 布局重构
-
 - 当修改配置时，结果信息动态渲染
-
 - 增加歌曲直链提取功能
 
 ## 2.x Version
@@ -92,7 +116,6 @@
 (1) New Feature
 
 - 增加批量保存输出日志
-
 - 处理文件名非法字符
 
 ### 2019.2.10 Release 2.1
@@ -106,7 +129,6 @@
 (1) New Feature
 
 - 自定义双语歌词的输出格式
-
 - 批量保存功能
 
 (2) Remove Feature
@@ -126,9 +148,7 @@
 (1) New Feature
 
 - 支持时间戳强制保留两位小数（测试），如无特殊需求无需开启
-
 - 重构代码
-
 - 绿色版运行需要 `Newtonsoft.Json.dll` 的支持
 
 ### 2017.8.19
@@ -154,9 +174,7 @@
 (1) New Feature
 
 - 对中英文歌词结果排序显示
-
 - 输入id号后显示歌词的同时能够显示歌曲名和歌手信息
-
 - 保存文件时默认保存文件名为“歌曲名 - 歌手”的格式
 
 ### 2017.3.11
