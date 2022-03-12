@@ -1,5 +1,15 @@
 ## 3.x Version
 
+### 2022.03.12 Release 3.6
+
+（1）New Feature
+
+- 支持 srt 格式输出 [#23](https://github.com/jitwxs/163MusicLyrics/issues/23)
+
+（2）Fix Bugs
+
+- 修复点击搜索不存在的歌曲时，程序报错问题
+
 ### 2022.03.05 Release 3.5
 
 （1）New Feature
