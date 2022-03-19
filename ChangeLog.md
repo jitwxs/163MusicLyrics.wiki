@@ -1,5 +1,15 @@
 ## 3.x Version
 
+### 2022.03.19 Release 3.7
+
+（1）Fix Bugs
+
+- 修复部分歌曲无法查询歌词的问题 [#43](https://github.com/jitwxs/163MusicLyrics/issues/43)
+
+（2）Optimized
+
+- 增加应用图标 [#42](https://github.com/jitwxs/163MusicLyrics/issues/42)
+
 ### 2022.03.12 Release 3.6
 
 （1）New Feature
