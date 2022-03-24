@@ -1,5 +1,11 @@
 ## 3.x Version
 
+### 2022.03.24 Release 3.8
+
+（1）Fix Bugs
+
+- 修复 srt 缺失最后一行问题 [#45](https://github.com/jitwxs/163MusicLyrics/issues/45)
+
 ### 2022.03.19 Release 3.7
 
 （1）Fix Bugs
