@@ -1,0 +1,1 @@
+使用问题和建议请在 [Issue](https://github.com/jitwxs/163MusicLyrics/issues) 沟通，定制开发请联系 jitwxs@foxmail.com
