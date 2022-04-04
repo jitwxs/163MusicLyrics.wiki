@@ -1,3 +1,27 @@
+## 4.x Version
+
+### 2022.04.24 Release 4.0
+
+（1）New Feature
+
+- 全新的应用图标与程序名，不再强绑定网易云
+- 音乐厂商增加对QQ音乐的支持 [#49](https://github.com/jitwxs/163MusicLyrics/issues/49)
+- 接入 NLogs 日志，后续程序异常时可提交错误日志进行排查 [#51](https://github.com/jitwxs/163MusicLyrics/issues/51) （社区贡献: @textGamex ）
+- 支持输入网址链接，自动提取歌曲ID或专辑ID [#48](https://github.com/jitwxs/163MusicLyrics/issues/48)
+
+（2）Fix Bugs
+
+- 修复网络返回码不为 200 时错误信息却为成功的 BUG （社区贡献: @textGamex ）
+- 修复输入错误专辑ID时程序会崩溃的问题 （社区贡献: @textGamex ）
+
+（3）Optimized
+
+- 项目框架与代码重构
+- 命名空间调整 [#55](https://github.com/jitwxs/163MusicLyrics/issues/55)
+- Framework v4.5.2 -> v4.8 [#39](https://github.com/jitwxs/163MusicLyrics/issues/39)
+- 修复开源协议错误问题 [#50](https://github.com/jitwxs/163MusicLyrics/issues/50)
+- 项目第三方依赖版本升级（社区贡献: @textGamex ）
+
 ## 3.x Version
 
 ### 2022.03.24 Release 3.8
