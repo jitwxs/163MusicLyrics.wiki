@@ -1,6 +1,27 @@
 ## 4.x Version
 
-### 2022.04.24 Release 4.0
+### 2022.04.10 Release 4.1
+
+（1）New Feature
+
+- 全新的 检查版本 功能 [#57](https://github.com/jitwxs/163MusicLyrics/issues/57)
+- 增加 更多设置 功能，包含以下子功能
+  - 自动检查版本 [#59](https://github.com/jitwxs/163MusicLyrics/issues/59)
+  - 自动读取剪贴板内容到输入框中 [#60](https://github.com/jitwxs/163MusicLyrics/issues/60)
+  - 记住搜索参数配置 [#76](https://github.com/jitwxs/163MusicLyrics/issues/76)
+
+（2）Fix Bugs
+
+- 修复当歌词不存在时，程序崩溃的错误 [#73](https://github.com/jitwxs/163MusicLyrics/pull/73)
+- 修复批量下载时未过滤空歌词的问题 [#74](https://github.com/jitwxs/163MusicLyrics/issues/74)
+
+（3）Optimized
+
+- 调整 README 描述，增加捐赠途径 [#69](https://github.com/jitwxs/163MusicLyrics/issues/69)
+- DLL 文件打包到 EXE 文件中 [#78](https://github.com/jitwxs/163MusicLyrics/pull/78)
+- 不再允许多开应用
+
+### 2022.04.04 Release 4.0
 
 （1）New Feature
 
