@@ -1,5 +1,28 @@
 ## 4.x Version
 
+### 2022.05.02 Release 4.2
+
+（1）New Feature
+
+（1）New Feature
+
+- 日文歌曲支持展示罗马音（依赖形式） [#20](https://github.com/jitwxs/163MusicLyrics/issues/20)
+- 增加 `优先原文（独立）`、`优先译文（独立）`的歌词排列类型，原有类型命名调整： [#81](https://github.com/jitwxs/163MusicLyrics/issues/81)
+  - ~~优先原文~~ --> 优先原文（交错）
+  - ~~优先译文~~ --> 优先译文（交错）
+  - ~~合并显示，优先原文~~ --> 优先原文（合并）
+  - ~~合并显示，优先译文~~ --> 优先译文（合并）
+
+（2）Fix Bugs
+
+- 歌词内容预先进行 HTML 解码，解决存在标签问题 [#80](https://github.com/jitwxs/163MusicLyrics/issues/80)
+- 修复检查更新页面时间时区错误问题
+
+（3）Optimized
+
+- 优化程序处理性能，增加异步处理逻辑 [#58](https://github.com/jitwxs/163MusicLyrics/issues/58)
+- 优化高 DPI 下显示质量 [#82](https://github.com/jitwxs/163MusicLyrics/pull/82)（社区贡献: @hoywu  ）
+
 ### 2022.04.10 Release 4.1
 
 （1）New Feature
