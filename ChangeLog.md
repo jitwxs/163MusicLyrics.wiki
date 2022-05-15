@@ -1,10 +1,19 @@
 ## 4.x Version
 
+### 2022.05.15 Release 4.3
+
+(1) Fix Bugs
+
+- 修复独立模式导出 SRT 歌词时，时间轴连接部分错误问题 [#86](https://github.com/jitwxs/163MusicLyrics/issues/86)
+- 修复 v4.2 版本强制两位功能失效的问题 [#88](https://github.com/jitwxs/163MusicLyrics/issues/88)
+
+(2) Optimized
+
+- 优化 QQ 音乐导出 SRT 歌词时，存在 `//` 的问题 [#85](https://github.com/jitwxs/163MusicLyrics/issues/85)
+
 ### 2022.05.02 Release 4.2
 
-（1）New Feature
-
-（1）New Feature
+(1) New Feature
 
 - 日文歌曲支持展示罗马音（依赖形式） [#20](https://github.com/jitwxs/163MusicLyrics/issues/20)
 - 增加 `优先原文（独立）`、`优先译文（独立）`的歌词排列类型，原有类型命名调整： [#81](https://github.com/jitwxs/163MusicLyrics/issues/81)
@@ -13,19 +22,19 @@
   - ~~合并显示，优先原文~~ --> 优先原文（合并）
   - ~~合并显示，优先译文~~ --> 优先译文（合并）
 
-（2）Fix Bugs
+(2) Fix Bugs
 
 - 歌词内容预先进行 HTML 解码，解决存在标签问题 [#80](https://github.com/jitwxs/163MusicLyrics/issues/80)
 - 修复检查更新页面时间时区错误问题
 
-（3）Optimized
+(3) Optimized
 
 - 优化程序处理性能，增加异步处理逻辑 [#58](https://github.com/jitwxs/163MusicLyrics/issues/58)
-- 优化高 DPI 下显示质量 [#82](https://github.com/jitwxs/163MusicLyrics/pull/82)（社区贡献: @hoywu  ）
+- 优化高 DPI 下显示质量 [#82](https://github.com/jitwxs/163MusicLyrics/pull/82)（社区贡献: @hoywu）
 
 ### 2022.04.10 Release 4.1
 
-（1）New Feature
+(1) New Feature
 
 - 全新的 检查版本 功能 [#57](https://github.com/jitwxs/163MusicLyrics/issues/57)
 - 增加 更多设置 功能，包含以下子功能
@@ -33,12 +42,12 @@
   - 自动读取剪贴板内容到输入框中 [#60](https://github.com/jitwxs/163MusicLyrics/issues/60)
   - 记住搜索参数配置 [#76](https://github.com/jitwxs/163MusicLyrics/issues/76)
 
-（2）Fix Bugs
+(2) Fix Bugs
 
 - 修复当歌词不存在时，程序崩溃的错误 [#73](https://github.com/jitwxs/163MusicLyrics/pull/73)
 - 修复批量下载时未过滤空歌词的问题 [#74](https://github.com/jitwxs/163MusicLyrics/issues/74)
 
-（3）Optimized
+(3) Optimized
 
 - 调整 README 描述，增加捐赠途径 [#69](https://github.com/jitwxs/163MusicLyrics/issues/69)
 - DLL 文件打包到 EXE 文件中 [#78](https://github.com/jitwxs/163MusicLyrics/pull/78)
@@ -46,19 +55,19 @@
 
 ### 2022.04.04 Release 4.0
 
-（1）New Feature
+(1) New Feature
 
 - 全新的应用图标与程序名，不再强绑定网易云
 - 音乐厂商增加对QQ音乐的支持 [#49](https://github.com/jitwxs/163MusicLyrics/issues/49)
 - 接入 NLogs 日志，后续程序异常时可提交错误日志进行排查 [#51](https://github.com/jitwxs/163MusicLyrics/issues/51) （社区贡献: @textGamex ）
 - 支持输入网址链接，自动提取歌曲ID或专辑ID [#48](https://github.com/jitwxs/163MusicLyrics/issues/48)
 
-（2）Fix Bugs
+(2) Fix Bugs
 
 - 修复网络返回码不为 200 时错误信息却为成功的 BUG （社区贡献: @textGamex ）
 - 修复输入错误专辑ID时程序会崩溃的问题 （社区贡献: @textGamex ）
 
-（3）Optimized
+(3) Optimized
 
 - 项目框架与代码重构
 - 命名空间调整 [#55](https://github.com/jitwxs/163MusicLyrics/issues/55)
@@ -70,53 +79,53 @@
 
 ### 2022.03.24 Release 3.8
 
-（1）Fix Bugs
+(1) Fix Bugs
 
 - 修复 srt 缺失最后一行问题 [#45](https://github.com/jitwxs/163MusicLyrics/issues/45)
 
 ### 2022.03.19 Release 3.7
 
-（1）Fix Bugs
+(1) Fix Bugs
 
 - 修复部分歌曲无法查询歌词的问题 [#43](https://github.com/jitwxs/163MusicLyrics/issues/43)
 
-（2）Optimized
+(2) Optimized
 
 - 增加应用图标 [#42](https://github.com/jitwxs/163MusicLyrics/issues/42)
 
 ### 2022.03.12 Release 3.6
 
-（1）New Feature
+(1) New Feature
 
 - 支持 srt 格式输出 [#23](https://github.com/jitwxs/163MusicLyrics/issues/23)
 
-（2）Fix Bugs
+(2) Fix Bugs
 
 - 修复点击搜索不存在的歌曲时，程序报错问题
 
 ### 2022.03.05 Release 3.5
 
-（1）New Feature
+(1) New Feature
 
 - 输出区域支持复制
 - 保存时新增 `Unicode` 编码格式
 
-（2）Fix Bugs
+(2) Fix Bugs
 
 - 修复点击保存按钮前如果配置发生变更时，需要重新点击搜索按钮才能保存的问题
 
-（3）Optimized
+(3) Optimized
 
 - 提升批量搜索时的程序性能
 
 ### 2022.03.02 Release 3.4
 
-（1）Fix Bugs
+(1) Fix Bugs
 
 - 修复 v3.3 版本中，对于单个歌曲，保存时直接报错的问题 [#36](https://github.com/jitwxs/163MusicLyrics/pull/36)
 - 修复当输入重复 ID 时，程序报错问题 [#37](https://github.com/jitwxs/163MusicLyrics/pull/37)
 
-（2）Optimized
+(2) Optimized
 
 - 优化输入多个 ID 时，对空格的处理 [#36](https://github.com/jitwxs/163MusicLyrics/pull/36)
 - 优化获取 VIP 歌曲直链时的错误提示 [#36](https://github.com/jitwxs/163MusicLyrics/pull/36)
@@ -128,7 +137,7 @@
 
 - 支持批量处理单个或多个专辑下的所有歌曲 [#3](https://github.com/jitwxs/163MusicLyrics/issues/3)
 
-（2）Optimized
+(2) Optimized
 
 - 优化代码性能
 - 网易云接口改为 HTTPS 调用 
@@ -142,7 +151,7 @@
 - 不再单独提供 `批量搜索` 选择框，程序会自动识别是否是批量搜索
 - 可以使用 `Enter` 键，替代 `搜索` 按钮
 
-（2）Optimized
+(2) Optimized
 
 - 系统异常处理重构，更加精简
 
@@ -258,9 +267,7 @@
 现在保存歌词可以选择命名格式，为以下三种，默认为第一种：
 
 - 歌曲名 - 歌手
-
 - 歌手 - 歌曲名
-
 - 歌曲名
 
 ### 2017.5.8
