@@ -1,5 +1,20 @@
 ## 4.x Version
 
+### 2022.05.28 Release 4.4
+
+（1）Fix Bugs
+
+- 修复 SRT 歌词丢失最后一行的问题 [#95](https://github.com/jitwxs/163MusicLyrics/issues/95)
+
+（）New Feature
+
+- 输入框支持输入本地文件夹路径，读取全部子文件名作为输入 [#27](https://github.com/jitwxs/163MusicLyrics/issues/27) [#93](https://github.com/jitwxs/163MusicLyrics/issues/93)
+
+（3）Optimized
+
+- Bump System.Net.Http from 4.3.0 to 4.3.4 [#91](https://github.com/jitwxs/163MusicLyrics/pull/91)
+- Bump System.Text.RegularExpressions from 4.3.0 to 4.3.1 [#92](https://github.com/jitwxs/163MusicLyrics/pull/92)
+
 ### 2022.05.15 Release 4.3
 
 (1) Fix Bugs
