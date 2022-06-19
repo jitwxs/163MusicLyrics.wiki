@@ -1,5 +1,15 @@
 ## 4.x Version
 
+### 2022.06.19 Release 4.5
+
+（1）New Feature
+
+- 歌词时间戳支持自定义格式 [#99](https://github.com/jitwxs/163MusicLyrics/issues/99)
+
+（2）Optimized
+
+- 优化程序性能
+
 ### 2022.05.28 Release 4.4
 
 （1）Fix Bugs
