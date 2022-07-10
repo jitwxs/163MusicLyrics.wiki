@@ -1,5 +1,11 @@
 ## 4.x Version
 
+### 2022.07.10 Release 4.6
+
+（1）New Feature
+
+- 译文歌词缺省时支持多种处理逻辑 [#99](https://github.com/jitwxs/163MusicLyrics/issues/106)
+
 ### 2022.06.19 Release 4.5
 
 （1）New Feature
