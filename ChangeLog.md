@@ -1,10 +1,17 @@
 ## 4.x Version
 
+### 2022.07.17 Release 4.7
+
+（1）Fix Bugs
+
+- 修复译文缺省功能在部分歌词输出格式中错误的问题 [#108](https://github.com/jitwxs/163MusicLyrics/issues/108)
+- 修复歌词时间戳位数截取时的策略错误问题 [#109](https://github.com/jitwxs/163MusicLyrics/issues/109)
+
 ### 2022.07.10 Release 4.6
 
 （1）New Feature
 
-- 译文歌词缺省时支持多种处理逻辑 [#99](https://github.com/jitwxs/163MusicLyrics/issues/106)
+- 译文歌词缺省时支持多种处理逻辑 [#106](https://github.com/jitwxs/163MusicLyrics/issues/106)
 
 ### 2022.06.19 Release 4.5
 
