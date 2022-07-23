@@ -1,5 +1,11 @@
 ## 4.x Version
 
+### 2022.07.23 Release 4.8
+
+（1）Fix Bugs
+
+- 修复部分译文歌词搜索时数组越界的报错 [#112](https://github.com/jitwxs/163MusicLyrics/issues/112)
+
 ### 2022.07.17 Release 4.7
 
 （1）Fix Bugs
