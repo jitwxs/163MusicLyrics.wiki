@@ -1,5 +1,17 @@
 ## 4.x Version
 
+### 2022.09.04 Release 4.9
+
+（1）Fix Bugs
+
+- 修复 QQ 音乐提取歌词可能的报错问题
+
+（2）New Feature
+
+- 译文匹配原文时支持配置毫秒精度容错功能 [#115](https://github.com/jitwxs/163MusicLyrics/issues/115)
+- 歌词空白行支持取消忽略的选项 [#117](https://github.com/jitwxs/163MusicLyrics/issues/117)
+- 增加歌曲封面获取功能 [#116](https://github.com/jitwxs/163MusicLyrics/issues/116)
+
 ### 2022.07.23 Release 4.8
 
 （1）Fix Bugs
