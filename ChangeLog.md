@@ -1,5 +1,18 @@
 ## 4.x Version
 
+### 2022.09.16 Release 5.0
+
+（1）Fix Bugs
+
+- 修复 "忽略空行" 功能关闭后，译文填充原文功能失效问题 [#122](https://github.com/jitwxs/163MusicLyrics/issues/122)
+- 修复批量保存功能，取消后仍然弹出保存结果的问题
+
+（2）Optimized
+
+- 优化系统 DPI 调整后应用模糊问题 [#121](https://github.com/jitwxs/163MusicLyrics/issues/121) 
+- 优化 QQ 音乐封面图片画质问题 [#123](https://github.com/jitwxs/163MusicLyrics/issues/123)
+- 代码优化 [#125](https://github.com/jitwxs/163MusicLyrics/pull/125)
+
 ### 2022.09.04 Release 4.9
 
 （1）Fix Bugs
