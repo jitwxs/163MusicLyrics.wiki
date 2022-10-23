@@ -1,4 +1,10 @@
-## 4.x Version
+## 5.x Version
+
+### 2022.10.13 Release 5.1
+
+（1）Fix Bugs
+
+- 修复 QQ 音乐歌词不存在时可能报错的问题 [#127](https://github.com/jitwxs/163MusicLyrics/issues/127)
 
 ### 2022.09.16 Release 5.0
 
@@ -12,6 +18,8 @@
 - 优化系统 DPI 调整后应用模糊问题 [#121](https://github.com/jitwxs/163MusicLyrics/issues/121) 
 - 优化 QQ 音乐封面图片画质问题 [#123](https://github.com/jitwxs/163MusicLyrics/issues/123)
 - 代码优化 [#125](https://github.com/jitwxs/163MusicLyrics/pull/125)
+
+## 4.x Version
 
 ### 2022.09.04 Release 4.9
 
