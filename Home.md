@@ -7,8 +7,5 @@
 
 ## Version Choose
 
-如没有特殊必要，选择最新版本即可，除非是新版本新引入的 BUG 问题。
-
-- `v3.x` 的最终版本为 `v3.8`，目前已停止维护。
-- `v2.x` 的最终版本为 v2.9，目前已停止维护。
+如没有特殊必要，选择最新版本即可，除非是新版本新引入的 BUG 问题，[=> Use Guide](https://github.com/jitwxs/163MusicLyrics/wiki/4.x-Guide)。
 
