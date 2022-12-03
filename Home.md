@@ -7,5 +7,9 @@
 
 ## Version Choose
 
-如没有特殊必要，选择最新版本即可，除非是新版本新引入的 BUG 问题，[=> Use Guide](https://github.com/jitwxs/163MusicLyrics/wiki/4.x-Guide)。
+如没有特殊必要，选择最新版本即可。
+
+## Use Guide
+
+点击右侧侧边栏，4.+ 版本（包括 5.x）选择 4.x-Guide 即可，其他老版本选择对应 Guide 文档。
 
