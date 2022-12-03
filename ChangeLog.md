@@ -1,5 +1,22 @@
 ## 5.x Version
 
+### 2022.12.03 Release 5.3
+
+（1）New Feature
+
+- QQ 音乐支持使用纯数字 ID 进行歌曲查询 [#135](https://github.com/jitwxs/163MusicLyrics/issues/135)
+
+（2）Fix Bugs
+
+- 逐字歌词部分歌曲查询失败的问题 [#135](https://github.com/jitwxs/163MusicLyrics/issues/135)
+- 修复开启逐字歌词后和罗马音功能冲突的问题
+
+### 2022.11.27 Release 5.2
+
+（1）New Feature
+
+- 逐字歌词模式（仅 QQ 音乐支持，需要安装插件）[#130](https://github.com/jitwxs/163MusicLyrics/issues/130)
+
 ### 2022.10.13 Release 5.1
 
 （1）Fix Bugs
