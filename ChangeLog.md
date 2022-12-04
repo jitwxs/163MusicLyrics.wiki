@@ -1,5 +1,23 @@
 ## 5.x Version
 
+### 2022.12.05 Release 5.4
+
+（1）New Feature
+
+- 搜索模式支持 “歌单” [#118](https://github.com/jitwxs/163MusicLyrics/issues/118) [#33](https://github.com/jitwxs/163MusicLyrics/issues/33)
+- 模糊搜索功能上线，支持 “歌曲”、“专辑”、“歌单” 三个搜索模式，本期暂不支持分页
+- 随着功能增加，新增 “快捷键” 说明菜单，帮助用户高效使用
+
+（2）Fix Bugs
+
+- 修复逐字歌词模式下，自定义时间戳规则不生效问题 [#137](https://github.com/jitwxs/163MusicLyrics/issues/137)
+- 修复其他已知问题
+
+（3）Optimized
+
+- 优化在批量搜索的场景下，程序的查询性能
+
+
 ### 2022.12.03 Release 5.3
 
 （1）New Feature
