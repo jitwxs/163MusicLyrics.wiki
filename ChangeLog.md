@@ -1,5 +1,12 @@
 ## 5.x Version
 
+### 2022.12.10 Release 5.5
+
+（1）Fix Bugs
+
+- 修复 QQ 音乐逐字歌词，时间戳漂移的问题 [#140](https://github.com/jitwxs/163MusicLyrics/issues/140)
+- 修复网址格式搜索时，关键词提取的 BUG [#139](https://github.com/jitwxs/163MusicLyrics/issues/139)
+
 ### 2022.12.05 Release 5.4
 
 （1）New Feature
