@@ -1,5 +1,22 @@
 ## 5.x Version
 
+### 2022.12.25 Release 5.6
+
+（1）New Feature
+
+- QQ 音乐歌曲支持短链接方式查询 [#144](https://github.com/jitwxs/163MusicLyrics/issues/144)
+- 新增 Cookie 功能，实现未公开的歌单查询 [#143](https://github.com/jitwxs/163MusicLyrics/issues/143)
+
+（2）Fix Bugs
+
+- 修复网易云音乐搜索功能失效的问题
+
+（3）Optimized
+
+- 搜索结果页增加“搜索来源”列 [#144](https://github.com/jitwxs/163MusicLyrics/issues/144)
+- 对于完整链接输入模式，现在可以自动识别歌曲音乐提供商和搜索类型，不再需要手动设置
+- 重构设置窗口 UI
+
 ### 2022.12.10 Release 5.5
 
 （1）Fix Bugs
