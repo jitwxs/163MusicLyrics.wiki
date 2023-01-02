@@ -1,5 +1,26 @@
 ## 5.x Version
 
+### 2023.01.02 Release 5.7
+
+（1）New Feature
+
+- 输出时新增跳过纯音乐选项，批量场景下更友好 [#147](https://github.com/jitwxs/163MusicLyrics/issues/147)
+- 支持自定义输出文件名，提供预设元变量 [#148](https://github.com/jitwxs/163MusicLyrics/issues/148)
+- 额外提供英文翻译、中文翻译两种翻译类型，满足手动翻译需求，预设百度翻译、彩云翻译两家提供商 [#146](https://github.com/jitwxs/163MusicLyrics/issues/146)
+- 重构译文输出排列，允许原生译文、罗马音等多种翻译类型同时输出 [#129](https://github.com/jitwxs/163MusicLyrics/issues/129) [#146](https://github.com/jitwxs/163MusicLyrics/issues/146)
+
+（2）Fix Bugs
+
+- 修复专辑类型模糊搜索时，应用报错的 BUG
+- 修复网易云音乐获取歌曲直链，可能应用崩溃的 BUG
+- 修复 QQ 音乐获取歌曲时，由于 base64 编码，可能查询失败的 BUG
+
+（3）Optimized
+
+- 升级应用相关依赖版本
+- 重构设置窗口 UI，满足新功能需求
+- 优化罗马音逻辑，对非日语歌曲不再展示罗马音
+
 ### 2022.12.25 Release 5.6
 
 （1）New Feature
