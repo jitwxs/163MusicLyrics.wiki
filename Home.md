@@ -11,5 +11,13 @@
 
 ## Use Guide
 
-点击右侧侧边栏，4.+ 版本（包括 5.x）选择 4.x-Guide 即可，其他老版本选择对应 Guide 文档。
+点击右侧侧边栏，按照您的版本按需查看
+
+- 5.7+ 版本选择 [5.7 Plus Guide](https://github.com/jitwxs/163MusicLyrics/wiki/5.7-Plus-Guide)
+- 4.x ~ 5.6 版本选择 [4.x Guide](https://github.com/jitwxs/163MusicLyrics/wiki/4.x-Guide)
+- 3.x 版本选择 [3.x Guide](https://github.com/jitwxs/163MusicLyrics/wiki/3.x-Guide)
+- 2.x 版本选择 [2.x Guide](https://github.com/jitwxs/163MusicLyrics/wiki/2.x-Guide)
+
+
+
 
