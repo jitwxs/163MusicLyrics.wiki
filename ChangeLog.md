@@ -1,5 +1,15 @@
 ## 5.x Version
 
+### 2023.01.08 Release 5.8
+
+（1）New Feature
+
+- 输出文件名功能新增 `fillLength` 函数，支持长度填充 [#148](https://github.com/jitwxs/163MusicLyrics/issues/148)
+
+（2）Fix Bugs
+
+- 修复歌词不存在时，查询报错的问题 [#152](https://github.com/jitwxs/163MusicLyrics/issues/152)
+
 ### 2023.01.02 Release 5.7
 
 （1）New Feature
