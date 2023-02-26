@@ -1,5 +1,16 @@
 ## 5.x Version
 
+### 2023.02.26 Release 5.9
+
+（1）New Feature
+
+- “独立” 歌词格式支持输出到不同文件中 [#163](https://github.com/jitwxs/163MusicLyrics/issues/163)
+- 支持聚合模糊搜索功能，查询全部音乐提供商结果 [#161](https://github.com/jitwxs/163MusicLyrics/issues/161)
+
+（2）Fix Bugs
+
+- 修复 QQ 音乐逐字歌词缺少最后一个时间戳问题 [#155](https://github.com/jitwxs/163MusicLyrics/issues/155)
+
 ### 2023.01.08 Release 5.8
 
 （1）New Feature
