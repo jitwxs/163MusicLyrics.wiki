@@ -1,3 +1,18 @@
+## 6.x Version
+
+### 2023.05.14 Release 6.0
+
+（1）Fix Bugs
+
+- 修复搜索专辑时，无法下载封面图片的问题
+- 修复使用合并模式导出歌词时，由于歌词数量不足导致的保存失败问题 [#170](https://github.com/jitwxs/163MusicLyrics/issues/170)
+- 修复批量保存歌曲直链时，可能出现的程序崩溃问题
+
+（2）Optimized
+
+- 优化自动读取剪贴板功能，更加智能，降低误触率 [#165](https://github.com/jitwxs/163MusicLyrics/issues/165)
+- 歌曲直链进行批量保存时，导出文件名保持和导出歌词文件名的规则一致 [#168](https://github.com/jitwxs/163MusicLyrics/issues/168) 
+
 ## 5.x Version
 
 ### 2023.02.26 Release 5.9
