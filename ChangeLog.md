@@ -1,5 +1,59 @@
 ## 6.x Version
 
+### 2024.12.29 Release 6.5
+
+（1）Fix Bugs
+
+- 修复网易云音乐，歌单搜索功能，查询结果不全问题 [#224](https://github.com/jitwxs/163MusicLyrics/issues/224) [#233](https://github.com/jitwxs/163MusicLyrics/issues/233)
+
+- “更多设置” 中部分配置项不再需要开启 “参数记忆” 功能才能保存 [#225](https://github.com/jitwxs/163MusicLyrics/issues/225)
+
+（2）Feature
+
+- 应用窗口支持等比例缩放，兼容不同分辨率设备 [#178](https://github.com/jitwxs/163MusicLyrics/issues/178) [#204](https://github.com/jitwxs/163MusicLyrics/issues/204) [#227](https://github.com/jitwxs/163MusicLyrics/issues/227)
+
+- 对于多个歌手的歌曲，支持自定义分隔符 [#215](https://github.com/jitwxs/163MusicLyrics/issues/215)
+
+### 2024.12.24 Release 6.4
+
+（1）Fix Bugs
+
+- 解决网易云 API 更新后匿名状态无法使用功能的问题 [#229](https://github.com/jitwxs/163MusicLyrics/issues/229)
+
+### 2024.08.25 Release 6.3
+
+（1）Fix Bugs
+
+- 修复 QQ 音乐获取歌名可能不正确的问题 [#212](https://github.com/jitwxs/163MusicLyrics/issues/212)
+
+- 修复扫盘功能可能报错 “您输入的 ID 不合法” 问题 [#213](https://github.com/jitwxs/163MusicLyrics/issues/213)
+
+- 修复 QQ 音乐逐字歌词和 “原始译文” 的兼容性问题 [#214](https://github.com/jitwxs/163MusicLyrics/issues/214)
+
+（2）Optimized
+
+- 优化当输入内容为空或扫盘功能扫盘结果为空时的提示信息：“您输入的ID不合法” --> "查询结果为空，请修改查询条件"
+
+### 2024.07.22 Release 6.2
+
+（1）Fix Bugs
+
+- SRT 字幕时间轴在开启逐字歌词模式下展示错误问题 [#189](https://github.com/jitwxs/163MusicLyrics/issues/189)
+
+（2）Feature
+
+- 新增拼音译文功能
+
+### 2024.02.19 Release 6.1
+
+（1）Fix Bugs
+
+- 修复批量保存时潜在的内存泄漏问题 [#187](https://github.com/jitwxs/163MusicLyrics/issues/187)
+
+（2）Optimized
+
+- 网易云模糊搜索功能，现在需要提供鉴权信息后才可使用 [#186](https://github.com/jitwxs/163MusicLyrics/issues/186)
+
 ### 2023.05.14 Release 6.0
 
 （1）Fix Bugs
