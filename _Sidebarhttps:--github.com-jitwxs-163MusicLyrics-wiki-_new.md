@@ -2,6 +2,7 @@
 
 - [[Home]]
 - User Guide
+  - [[7.0 Plus Guide]]
   - [[5.7 Plus Guide]]
   - [[4.x Guide]]
   - [[3.x Guide]]
