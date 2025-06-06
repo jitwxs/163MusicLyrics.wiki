@@ -1,3 +1,47 @@
+## 7.x Version
+
+### 2025.06.06 Release 7.1
+
+（1）Feature
+
+- [#246](https://github.com/jitwxs/163MusicLyrics/issues/246) 新增 “中文处理” 配置，支持强制简体或强制繁体
+- 新增 “主题” 功能，支持跟随系统、亮色和暗黑模式
+- [#259](https://github.com/jitwxs/163MusicLyrics/issues/259) 完整的 MacOS 支持
+- 配置文件现在存储在用户目录，“应用设置” 中新增配置文件功能，快捷打开目录
+- 日志文件路径改为与应用同级目录下，不再放置在 Logs 目录中
+
+（2）Fix Bugs
+
+- [#244](https://github.com/jitwxs/163MusicLyrics/issues/244) 优化大数据量情况下无法获取的问题
+- https://github.com/jitwxs/163MusicLyrics/issues/256
+- #255 修复部分场景下 QQ 音乐搜索失败问题
+- https://github.com/jitwxs/163MusicLyrics/issues/261 
+- [#262](https://github.com/jitwxs/163MusicLyrics/issues/262) 文件名后缀修复为小写
+- [#263](https://github.com/jitwxs/163MusicLyrics/issues/263) 修复 Linux 和 MacOS 系统下，配置文件无法正常保存的问题
+- https://github.com/jitwxs/163MusicLyrics/issues/264
+- 修复信号灯、歌词匹配的已知问题
+
+### 2025.06.02 Release 7.0
+
+（1）Feature
+
+- https://github.com/jitwxs/163MusicLyrics/issues/179
+- https://github.com/jitwxs/163MusicLyrics/issues/199
+- https://github.com/jitwxs/163MusicLyrics/issues/221
+- https://github.com/jitwxs/163MusicLyrics/issues/231
+- https://github.com/jitwxs/163MusicLyrics/issues/237
+- https://github.com/jitwxs/163MusicLyrics/issues/243 
+- https://github.com/jitwxs/163MusicLyrics/issues/247 
+- https://github.com/jitwxs/163MusicLyrics/issues/257 
+
+（2）Fix Bugs
+
+- https://github.com/jitwxs/163MusicLyrics/issues/235
+- https://github.com/jitwxs/163MusicLyrics/issues/236
+- https://github.com/jitwxs/163MusicLyrics/issues/245
+- https://github.com/jitwxs/163MusicLyrics/issues/248
+- https://github.com/jitwxs/163MusicLyrics/issues/250 
+
 ## 6.x Version
 
 ### 2024.12.29 Release 6.5
