@@ -8,9 +8,28 @@
 - `v6.5` 版本为 Winform 架构的最后一个版本，下一个版本为 `v7.0` 自此起支持跨平台特性。
 - `v2.3` 版本起，不再提供 `.exe` 安装版本，仅提供绿色版，免安装直接使用。
 
-## Version Choose
+## Quick Start
 
-如没有特殊必要，选择最新版本即可。
+### Windows
+
+1. 下载 `MusicLyricApp-*-win-x64.tar.gz` 文件
+2. 解压缩
+3. 双击打开 `MusicLyricApp-*-win-x64.exe`
+
+### Linux
+
+1. 下载 `MusicLyricApp-*-linux-x64.tar.gz` 文件
+2. 解压缩
+3. 添加可执行权限 `chmod +x MusicLyricApp`
+4. 双击打开 `MusicLyricApp`
+
+### MacOS
+
+1. 下载合适 CPU 的压缩包文件
+    - 如果是 Intel CPU，下载 `MusicLyricApp-*-osx-x64.tar` 文件
+    - 如果是 Apple CPU，下载 `MusicLyricApp-*-osx-arm64.tar` 文件
+2. 解压缩
+3. 双击打开 `MusicLyricApp-*-*` 文件
 
 ## Use Guide
 
