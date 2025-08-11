@@ -1,5 +1,22 @@
 ## 7.x Version
 
+### 2025.08.11 Release 7.2
+
+（1）Feature
+
+- [#272](https://github.com/jitwxs/163MusicLyrics/issues/272) [#280](https://github.com/jitwxs/163MusicLyrics/issues/280) 新增 windows-x86 架构应用
+- [#274](https://github.com/jitwxs/163MusicLyrics/issues/274) 逐字歌词新增 A2 模式
+- [#276](https://github.com/jitwxs/163MusicLyrics/issues/276) Windows 安装包改用 ZIP 格式上传
+- [#285](https://github.com/jitwxs/163MusicLyrics/issues/285) 支持 QQ 音乐分享链接进行搜索功能
+
+（2）Fix Bugs
+
+#268 修复 MacOS 图标丢失问题
+- [#270](https://github.com/jitwxs/163MusicLyrics/issues/270) [#286](https://github.com/jitwxs/163MusicLyrics/issues/286) 修复 QQ 音乐部分歌词开头乱码问题
+- [#275](https://github.com/jitwxs/163MusicLyrics/issues/275) 修复 Windows 图标丢失问题
+- [#277](https://github.com/jitwxs/163MusicLyrics/issues/277) 修复网易云音乐部分歌词时间轴无法解析问题
+- [#281](https://github.com/jitwxs/163MusicLyrics/issues/281) 修复网易云音乐批量搜索潜在的保存失败问题
+
 ### 2025.06.06 Release 7.1
 
 （1）Feature
