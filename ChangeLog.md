@@ -1,4 +1,89 @@
+## 8.x Version
+
+### 2026.11.15 Release 8.0
+
+8.0 是一次整体重做：全新的单窗口界面，新增汽水音乐、本地搜索和歌词编辑，并同时提供 Windows、macOS、Linux 版本。详见 [8.0 Guide](https://github.com/jitwxs/163MusicLyrics/wiki/8.0-Guide)。
+
+（1）Feature
+
+- 全新界面：基于 .NET 10、Avalonia 12 和 TKCode.Arc 重写，改为左侧导航的单窗口布局，支持浅色 / 深色主题
+- 新增汽水音乐：支持单曲、专辑、歌单和分享短链，模糊搜索无需登录
+- 新增本地搜索：扫描本地音乐文件（MP3 / FLAC / M4A / OGG / WAV），按标签匹配歌曲，确认后把歌词保存在音乐旁边
+- 歌词可直接编辑：预览带行号和时间戳高亮，支持查找替换（区分大小写、全字匹配、正则）和撤销，保存时写入修改后的歌词；支持取消和还原，有未保存的修改时换歌或退出前会提示
+- 新增繁體中文界面，切换界面语言后立即生效，无需重启
+- 模糊搜索结果直接在页面内显示，勾选一首查看歌词，勾选多首进入下载管理
+- 粘贴任意平台的链接时自动识别平台和类型
+- 下载的直链和封面与歌词使用相同的文件名
+- 下载管理改为侧边栏页面，支持按歌名、歌手、专辑、ID 筛选，每一行可以单独保存或查看详情，启动时自动恢复最近缓存的歌曲
+- 设置项按「歌词定制、扩展、网络设置、下载与缓存、应用设置、快捷键」分组，放在侧边栏中
+- LRC / SRT 时间戳提供常用预设，并实时显示示例
+- 登录 Cookie 自动检查有效性并显示登录状态，每个 Cookie 旁可一键打开平台网页版；在线歌词页显示当前平台的登录状态，点击即可前往设置
+- 新增「快捷键」设置页，`⌘ /`（Windows / Linux 为 `Ctrl + /`）直接打开
+- 日志改为写入系统日志目录，可在「应用设置 › 配置与日志」中查看占用空间、打开目录、清理旧日志
+
+（2）Fix Bugs
+
+- 修复 QQ 音乐未登录时关键字搜索提示「网络错误」的问题，现在会提示需要登录，并可直接前往设置 Cookie
+- 修复单独下载直链、封面时文件名与歌词不一致的问题
+- 修复复制、下载直链时可能使用页面当前选中的平台、而不是歌曲所属平台的问题
+- 修复从下载管理打开歌曲详情时，未重置搜索类型的问题
+- 修复日志写在程序目录导致的问题：在只读目录（如 Program Files、/opt）下无法写入，在 macOS 上会改动已签名的应用包
+- 修复分享短链解析失败时提示不明确的问题，并缩短等待时间
+
 ## 7.x Version
+
+### 2026.11.09 Release 7.5
+
+（1）Feature
+
+- [#314](https://github.com/jitwxs/163MusicLyrics/issues/314) 新增复制封面链接功能，并将歌曲链接复制入口统一至播放区域右键菜单
+- [#340](https://github.com/jitwxs/163MusicLyrics/issues/340) 新增文件日志开关，支持在设置中即时启用或关闭日志写入
+- 新增在设置页直接打开歌词输出目录的功能
+- 优化跨平台打包流程，支持一键生成 Windows、Linux 和 macOS 分发包，并自动读取项目版本号
+
+（2）Fix Bugs
+
+- [#339](https://github.com/jitwxs/163MusicLyrics/issues/339) 修复 QQ 音乐关键词搜索客户端参数不匹配导致搜索结果为空的问题
+- [#338](https://github.com/jitwxs/163MusicLyrics/issues/338) 修复 macOS 应用包结构及压缩解压后签名失效的问题，增加归档解压后的签名校验
+- 修复设置页目录选择器的窗口归属问题
+- 修复取消选择歌词输出目录时误报错误的问题，并完善输出目录、缓存目录选择的异常处理
+
+### 2026.11.01 Release 7.4
+
+（1）Feature
+
+- [#317](https://github.com/jitwxs/163MusicLyrics/issues/317) 新增完整英文界面与多语言文案配置，支持中英文切换
+- [#324](https://github.com/jitwxs/163MusicLyrics/issues/324) 新增复制歌曲链接功能
+
+（2）Fix Bugs
+
+- [#333](https://github.com/jitwxs/163MusicLyrics/issues/333) 修复 QQ 音乐关键词搜索请求缺少公共参数的问题
+- [#329](https://github.com/jitwxs/163MusicLyrics/issues/329) 修复歌词输出顺序处理时的边界问题
+- [#322](https://github.com/jitwxs/163MusicLyrics/issues/322) 修复网易云歌词 HTML 实体未正确解码的问题
+- [#297](https://github.com/jitwxs/163MusicLyrics/issues/297) 修复 QQ 逐字歌词行尾时间戳丢失的问题
+- [#315](https://github.com/jitwxs/163MusicLyrics/issues/315) 加固 QQ 歌单响应数据处理，避免空值导致异常
+- [#312](https://github.com/jitwxs/163MusicLyrics/issues/312) 修复深色模式下设置页的显示问题
+
+### 2026.03.14 Release 7.3
+
+（1）Feature
+
+- [#309](https://github.com/jitwxs/163MusicLyrics/issues/309) 新增网络代理配置与 UI 设置（含新增 HTTP 代理）
+- [#208](https://github.com/jitwxs/163MusicLyrics/issues/208) 新增独立的 LRC / SRT 格式转换功能与相关 UI
+- [#304](https://github.com/jitwxs/163MusicLyrics/issues/304) 新增同名文件冲突处理策略与设置项
+- [#305](https://github.com/jitwxs/163MusicLyrics/issues/305) 新增退出前确认
+- [#306](https://github.com/jitwxs/163MusicLyrics/issues/306) 新增输出文件名歌手数上限配置
+- [#206](https://github.com/jitwxs/163MusicLyrics/issues/206) [#251](https://github.com/jitwxs/163MusicLyrics/issues/251) [#301](https://github.com/jitwxs/163MusicLyrics/issues/301) 批量搜索功能完善（含文件夹选择、结果管理、UI 优化）
+- [#284](https://github.com/jitwxs/163MusicLyrics/issues/284) 重构歌词、封面下载 UI
+- 新增音频播放功能与批量搜索 UI 增强
+- 增强存储服务（额外资源下载与缓存）
+- 设置页布局简化，提示优化减少弹窗打扰
+
+（2）Fix Bugs
+
+- [#308](https://github.com/jitwxs/163MusicLyrics/issues/308) 修复 XML 解析问题
+- 修复 / 优化模糊搜索结果处理与批量搜索页面显示问题
+- 修复提示信息的展示问题
 
 ### 2025.08.11 Release 7.2
 
